@@ -7,8 +7,6 @@
 </style>
 </head>
 <body>
-<a name="Wiki"></a>
-<h1 >Wiki<a href="#Wiki" class="wiki-anchor">&para;</a></h1>
 	<p>기본 접속 아이디/비밀번호는 admin/admin입니다</p>
 	<a name="에너지-닥터그라파나-접속주소-http27961311833006"></a>
 <h2 >에너지 닥터(그라파나) 접속주소 : [[<a class="external" href="">Empty</a>]]<a href="#에너지-닥터그라파나-접속주소-http27961311833006" class="wiki-anchor">&para;</a></h2>
