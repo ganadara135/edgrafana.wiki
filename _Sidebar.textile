@@ -5,7 +5,7 @@
 <li>4 <a href=""> Backend 장비설정 메뉴 : under construction</a></li>
 <li>5 <a href=""> 엣지 백앤드 : under construction </a></li>
 <li>6 홈페이지 : homepage </li>
-<li>7 <a href="Explore">탐색 : Explore </a></li>
+<li>7 <a href="Explorer">탐색 : Explore </a></li>
 <li>8 <a href="Alerting">알람 : Alerting</a></li>
 
 <p><a href="https://hajdjnzaikfrjfwhbr5ejq-on.drv.tw/energydocter/www.edfems.doc/">데이터수집기 : Openems</a></p>
