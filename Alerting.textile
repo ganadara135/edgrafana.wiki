@@ -1,0 +1,39 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<head>
+<title>Energydoctor altering</title>
+<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+<style>
+body { font:80% Verdana,Tahoma,Arial,sans-serif; }
+h1, h2, h3, h4 {  font-family: "Trebuchet MS",Georgia,"Times New Roman",serif; }
+ul.toc { padding: 4px; margin-left: 0; }
+ul.toc li { list-style-type:none; }
+ul.toc li.heading2 { margin-left: 1em; }
+ul.toc li.heading3 { margin-left: 2em; }
+a.wiki-anchor { display: none; margin-left: 6px; text-decoration: none; }
+a.wiki-anchor:hover { color: #aaa !important; text-decoration: none; }
+h1:hover a.wiki-anchor, h2:hover a.wiki-anchor, h3:hover a.wiki-anchor { display: inline; color: #ddd; }
+</style>
+</head>
+<body>
+<a name="Energydoctor-alerting"></a>
+<h1 >Energydoctor alerting<a href="#Energydoctor-alerting" class="wiki-anchor">&para;</a></h1>
+
+
+	<p>알림 및 공지설정을 할 수있는 탭입니다</p>
+
+
+	<a name="alerting-기본탭"></a>
+<h3 >alerting 기본탭<a href="#alerting-기본탭" class="wiki-anchor">&para;</a></h3>
+
+
+	<p><img src="https://user-images.githubusercontent.com/24896007/90331239-e591c400-dfed-11ea-9cb7-6dc64bed6ea4.png" alt="" /><br />Alerting의 초기화면으로 알람설정을 한눈에 확인할 수 있습니다</p>
+
+
+	<a name="altering-설정탭"></a>
+<h3 >altering 설정탭<a href="#altering-설정탭" class="wiki-anchor">&para;</a></h3>
+
+
+	<p><img src="https://user-images.githubusercontent.com/24896007/90331245-ea567800-dfed-11ea-9b26-8927eecc1169.png" alt="" /><br />Alerting를 설정할 수 있으며, 바로 샘플이 출력되서 상단에 표시되고<br />대시보드에 출력할 수 있게 설정할 수 있습니다</p>
+</body>
+</html>
