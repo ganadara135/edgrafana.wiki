@@ -1,4 +1,4 @@
-<li>EnergyDoctor home : <a class="wiki-page" href="Grafana_home.html">grafana_home</a></li>
+<li>EnergyDoctor home : <a class="wiki-page" href="Home">edgrafana_home</a></li>
 <li>Dashboard : <a class="wiki-page" href="Energydoctor_dashboard.html">energydoctor_dashboard</a></li>
 <li>Edge 장비설정 메뉴 : <a class="external" href="http://49.50.164.170:8080/system/console/configMgr">under construction</a> </li>
 <li>Backend 장비설정 메뉴 : <a class="external" href="http://27.96.134.194:8079/system/console/configMgr">under construction</a></li>
