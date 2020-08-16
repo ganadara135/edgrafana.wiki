@@ -14,7 +14,7 @@
 <h2 >에너지 닥터(그라파나) 접속주소 : [[<a class="external" href="">Empty</a>]]<a href="#에너지-닥터그라파나-접속주소-http27961311833006" class="wiki-anchor">&para;</a></h2>
 
 	<p>에너지 닥터는 Openems에서 수집된 정보를 시계열 데이터로 처리 및 분석하여<br />사용자가 설정해 놓은 그래프나 표로 데이터를 보기 쉽고 편하게 운용할 수 있도록해줍니다</p>
-	<p><img src="./img/home_aa.png" alt="" /></p>
+	<p><img src="https://user-images.githubusercontent.com/24896007/90331267-f2161c80-dfed-11ea-9efa-d7631ebd54f3.png" alt="" /></p>
 
 	<ol>
 	<li>EnergyDoctor home : <a class="wiki-page" href="Grafana_home.html">grafana_home</a></li>
@@ -34,4 +34,22 @@
 	<p>추가 정보<br />Openems : <a class="wiki-page" href="Openems_main.html">Openems_main</a></p>
 </body>
 </html>
+
+![Alerting1](https://user-images.githubusercontent.com/24896007/90331239-e591c400-dfed-11ea-9cb7-6dc64bed6ea4.png)
+![Alerting2](https://user-images.githubusercontent.com/24896007/90331245-ea567800-dfed-11ea-9b26-8927eecc1169.png)
+![dash_activepower](https://user-images.githubusercontent.com/24896007/90331249-ec203b80-dfed-11ea-96af-8e77e6fe32c1.png)
+![dash_analytic](https://user-images.githubusercontent.com/24896007/90331250-ecb8d200-dfed-11ea-9082-499e250f41fb.png)
+![dash_datalist](https://user-images.githubusercontent.com/24896007/90331251-ed516880-dfed-11ea-9813-a9788d0cac71.png)
+![dash_gauge](https://user-images.githubusercontent.com/24896007/90331252-ed516880-dfed-11ea-9e47-f67797d9d43e.png)
+![dash_heatmap](https://user-images.githubusercontent.com/24896007/90331254-ede9ff00-dfed-11ea-95b5-040a30aa7044.png)
+![dash_panel](https://user-images.githubusercontent.com/24896007/90331255-ede9ff00-dfed-11ea-9cb1-e4155aa6f24c.png)
+![dash_Regression](https://user-images.githubusercontent.com/24896007/90331258-ef1b2c00-dfed-11ea-98e5-d4e11b0e22e1.png)
+![energydoctor_home1](https://user-images.githubusercontent.com/24896007/90331260-efb3c280-dfed-11ea-82d9-a56127aa0bc4.png)
+![energydoctor_home2](https://user-images.githubusercontent.com/24896007/90331263-f04c5900-dfed-11ea-9b56-c80184068d40.png)
+![energydoctor_home3](https://user-images.githubusercontent.com/24896007/90331264-f0e4ef80-dfed-11ea-824a-889d6d5c6cbb.png)
+![explorer](https://user-images.githubusercontent.com/24896007/90331265-f0e4ef80-dfed-11ea-9df9-a98a3c9e86bd.png)
+![home_aa (1)](https://user-images.githubusercontent.com/24896007/90331266-f17d8600-dfed-11ea-8f83-f09051ed4990.png)
+![home_aa](https://user-images.githubusercontent.com/24896007/90331267-f2161c80-dfed-11ea-9efa-d7631ebd54f3.png)
+![home](https://user-images.githubusercontent.com/24896007/90331268-f2aeb300-dfed-11ea-8714-e10e5a0e8e1b.png)
+
 
