@@ -1,5 +1,5 @@
-<li>EnergyDoctor home : <a class="wiki-page" href="Home">edgrafana_home</a></li>
-<li>Dashboard : <a class="wiki-page" href="Energydoctor_dashboard.html">energydoctor_dashboard</a></li>
+<li>1 첫페이지 : <a class="wiki-page" href="Home">Home</a></li>
+<li>2 Dashboard : <a class="wiki-page" href="Energydoctor_dashboard.html">energydoctor_dashboard</a></li>
 <li>Edge 장비설정 메뉴 : <a class="external" href="http://49.50.164.170:8080/system/console/configMgr">under construction</a> </li>
 <li>Backend 장비설정 메뉴 : <a class="external" href="http://27.96.134.194:8079/system/console/configMgr">under construction</a></li>
 <li>엣지 백앤드 : <a class="external" href="http://49.50.164.170/backend/">http://49.50.164.170/backend/</a></li>
