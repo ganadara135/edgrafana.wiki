@@ -1,0 +1,8 @@
+<li>EnergyDoctor home : <a class="wiki-page" href="Grafana_home.html">grafana_home</a></li>
+		<li>Dashboard : <a class="wiki-page" href="Energydoctor_dashboard.html">energydoctor_dashboard</a></li>
+		<li>Edge 장비설정 메뉴 : <a class="external" href="http://49.50.164.170:8080/system/console/configMgr">http://49.50.164.170:8080/system/console/configMgr</a> </li>
+		<li>Backend 장비설정 메뉴 : <a class="external" href="http://27.96.134.194:8079/system/console/configMgr">http://27.96.134.194:8079/system/console/configMgr</a></li>
+		<li>엣지 백앤드 : <a class="external" href="http://49.50.164.170/backend/">http://49.50.164.170/backend/</a></li>
+		<li>에너지닥터 홈페이지 : <a class="external" href="http://energydoctor.kr/">http://energydoctor.kr/</a></li>
+		<li>Explore : <a class="wiki-page" href="Energydoctor_explore.html">energydoctor_explore</a></li>
+		<li>Altering : <a class="wiki-page" href="Energydoctor_altering.html">energydoctor_altering</a></li>
