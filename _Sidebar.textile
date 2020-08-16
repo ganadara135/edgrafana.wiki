@@ -4,7 +4,7 @@
 <li>3 <a href=""> Edge 장비설정 메뉴 : under construction</a> </li>
 <li>4 <a href=""> Backend 장비설정 메뉴 : under construction</a></li>
 <li>5 <a href=""> 엣지 백앤드 : under construction </a></li>
-<li>6 <a href="Homepage">홈페이지 : homepage </a></li>
+<li>6 홈페이지 : homepage </li>
 <li>7 <a href="Explore">검색 : Explore </a></li>
 <li>8 <a href="Altering">알람 : Altering</a></li>
 
