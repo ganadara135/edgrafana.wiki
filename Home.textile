@@ -17,6 +17,6 @@
 	<p>※초기 접속 아이디/비밀번호는 admin/admin입니다</p>
 
 
-	<p>추가 정보<br />Openems : <a class="wiki-page" href="Openems_main.html">Openems_main</a></p>
+	<p>추가 정보<br />Openems : <a href="https://hajdjnzaikfrjfwhbr5ejq-on.drv.tw/energydocter/www.edfems.doc/">Openems 설정</a></p>
 </body>
 </html>
