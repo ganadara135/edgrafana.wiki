@@ -7,9 +7,8 @@
 </style>
 </head>
 <body>
-	<p>기본 접속 아이디/비밀번호는 admin/admin입니다</p>
 	<a name="에너지-닥터그라파나-접속주소-http27961311833006"></a>
-<h2 >에너지 닥터(그라파나) 접속주소 : [[<a class="external" href="">Empty</a>]]<a href="#에너지-닥터그라파나-접속주소-http27961311833006" class="wiki-anchor">&para;</a></h2>
+<h2>에너지 닥터(grafana) 접속주소 : [[<a class="external" href="">Empty</a>]]<a href="#에너지-닥터그라파나-접속주소-http27961311833006" class="wiki-anchor">&para;</a></h2>
 
 	<p>에너지 닥터는 Openems에서 수집된 정보를 시계열 데이터로 처리 및 분석하여<br />사용자가 설정해 놓은 그래프나 표로 데이터를 보기 쉽고 편하게 운용할 수 있도록해줍니다</p>
 	<p><img src="https://user-images.githubusercontent.com/24896007/90331267-f2161c80-dfed-11ea-9efa-d7631ebd54f3.png" alt="" /></p>
