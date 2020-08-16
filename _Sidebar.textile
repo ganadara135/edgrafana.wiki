@@ -1,10 +1,11 @@
-<li>1 <a href="Home"> 첫페이지 : Home</a></li>
-<li>2 <a href="Grafana-Home">Grafana-Home</a></li>
-<li>3 <a href="Dashboard"> 대시보드 : Dashboard </a></li>
-<li>Edge 장비설정 메뉴 : <a href="">under construction</a> </li>
-<li>Backend 장비설정 메뉴 : <a  href="">under construction</a></li>
-<li>엣지 백앤드 : <a  href=""> </a></li>
-<li><a href="Explore">검색 : Explore </a></li>
-<li><a href="Altering">알람 : Altering</a></li>
+<li>0 <a href="Home"> 첫페이지 : Home</a></li>
+<li>1 <a href="Grafana-Home">Grafana-Home</a></li>
+<li>2 <a href="Dashboard"> 대시보드 : Dashboard </a></li>
+<li>3 <a href=""> Edge 장비설정 메뉴 : under construction</a> </li>
+<li>4 <a href=""> Backend 장비설정 메뉴 : under construction</a></li>
+<li>5 <a href=""> 엣지 백앤드 : under construction </a></li>
+<li>6 <a href="Homepage">홈페이지 : homepage </a></li>
+<li>7 <a href="Explore">검색 : Explore </a></li>
+<li>8 <a href="Altering">알람 : Altering</a></li>
 
 <p><a href="https://hajdjnzaikfrjfwhbr5ejq-on.drv.tw/energydocter/www.edfems.doc/">데이터수집기 : Openems</a></p>
