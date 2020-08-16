@@ -1,10 +1,10 @@
 <li>1 <a href="Home"> 첫페이지 : Home</a></li>
 <li>2 <a href="Grafana-Home">Grafana-Home</a></li>
-<li>2 Dashboard : <a class="wiki-page" href="Energydoctor_dashboard.html">energydoctor_dashboard</a></li>
-<li>Edge 장비설정 메뉴 : <a class="external" href="http://49.50.164.170:8080/system/console/configMgr">under construction</a> </li>
-<li>Backend 장비설정 메뉴 : <a class="external" href="http://27.96.134.194:8079/system/console/configMgr">under construction</a></li>
-<li>엣지 백앤드 : <a class="external" href="http://49.50.164.170/backend/">http://49.50.164.170/backend/</a></li>
-<li>Explore : <a class="wiki-page" href="Energydoctor_explore.html">energydoctor_explore</a></li>
-<li>Altering : <a class="wiki-page" href="Energydoctor_altering.html">energydoctor_altering</a></li>
+<li>3 <a href="Dashboard"> 대시보드 : Dashboard </a></li>
+<li>Edge 장비설정 메뉴 : <a href="">under construction</a> </li>
+<li>Backend 장비설정 메뉴 : <a  href="">under construction</a></li>
+<li>엣지 백앤드 : <a  href=""> </a></li>
+<li><a href="Explore">검색 : Explore </a></li>
+<li><a href="Altering">알람 : Altering</a></li>
 
-<p> Openems : <a class="wiki-page" href="Openems_main.html">Openems_main</a></p>
+<p><a href="https://hajdjnzaikfrjfwhbr5ejq-on.drv.tw/energydocter/www.edfems.doc/">데이터수집기 : Openems</a></p>
